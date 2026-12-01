@@ -1,0 +1,15 @@
+{
+  "name": "yaml-env-render",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Render YAML templates with environment variables.",
+  "author": "Tessa Graham",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  }
+}
